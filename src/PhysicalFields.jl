@@ -20,6 +20,9 @@ using
     LinearAlgebra
 
 export
+    # operators
+    ==, ≠, ≈, !, <, ≤, ≥, >, +, -, *, ÷, %, /, ^, 
+    
     # abstract types
 
     MNumbers,                 # An abstract type for mutable numbers.
@@ -72,6 +75,7 @@ export
 
     # methods
 
+    copy,
     get,
     getindex,
     set!,
@@ -92,29 +96,10 @@ export
     toCGS,
     toSI,
 
-    abs,
-    round,
-    ceil,
-    floor,
-    sign,
-    sin,
-    cos,
-    tan,
-    sinh,
-    cosh,
-    tanh,
-    asin,
-    acos,
-    atan,
-    asinh,
-    acosh,
-    atanh,
-    log,
-    log2,
-    log10,
-    exp,
-    exp2,
-    exp10,
+    abs, round, ceil, floor, sign,
+    sin, cos, tan, sinh, cosh, tanh,
+    asin, acos, atan, asinh, acosh, atanh,
+    log, log2, log10, exp, exp2, exp10,
     sqrt,
     
     norm,
